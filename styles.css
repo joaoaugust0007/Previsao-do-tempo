@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url('img/blue-rainy-meadow-misty-trail-te-2560x1440.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 450px;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.input-cidade {
+    border: none;
+    outline: none;
+    padding: 15px;
+    border-radius: 15px;
+    width: calc(90% - 100px);
+    background-color: #7c7c7c2b;
+    color: #fff;
+    margin-right: 40px;
+    font-size: 16px;
+}
+
+.btn {
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #7c7c7c2b;
+    cursor: pointer;
+    margin-left: 8px;
+    float: right;
+    background-color: #7c7c7c;
+    transition: all 0.4s;
+
+}
+
+.btn:hover {
+    background-color: #F2EBE7;
+    transform: scale(1.1);
+}
+
+.btn img {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+.caixa-menor {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.cidade {
+    font-size: 28px;
+    color: #fff;
+
+}
+
+.temperatura {
+    font-size: 30px;
+    color: #fff;
+    margin-top: 10px;
+    font-weight: bold;
+
+}
+
+.umidade {
+    color: #fff;
+}
+
+.botao-sugestao {
+    width: 100%;
+    background-color: rgba(14, 121, 255, 0.9);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    color: #fff;
+    transition: all 0.4s;
+    font-size: 16px;
+}
+
+.botao-sugestao:hover {
+    color: #000;
+    background-color: #ADD8E6;
+    transform: scale(1.05);
+}
+
+.botao-sugestao:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+.resposta-ia {
+    margin-top: 20px;
+    color: #fff;
+    font-size: 16px;
+    text-align: left;
+    line-height: 1.5;
+}
