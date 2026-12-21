@@ -34,7 +34,7 @@ async function buscaCidade() {
 }
 
 function detectarVoz() {
-
+    // OBs: new window.webkitSpeechRecognition() Não funciona no Google Chromium, apenas no Google Chrome !
     let reconhecimento = new window.webkitSpeechRecognition();
     reconhecimento.lang = 'pt-BR'
     reconhecimento.start();
